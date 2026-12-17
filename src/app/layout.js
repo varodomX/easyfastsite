@@ -1,9 +1,9 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Easyfastsite — Developer & Digital Creator",
+  title: "Easyfastsite — รับออกแบบเว็บไซต์ธุรกิจและร้านค้าออนไลน์",
   description:
-    "พอร์ตโฟลิโอของ Easyfastsite นักพัฒนาเว็บไซต์ ตั้งแต่ไอเดียและการออกแบบ ไปจนถึงประสบการณ์ดิจิทัลที่ใช้งานได้จริง",
+    "Easyfastsite รับออกแบบและพัฒนาเว็บไซต์ธุรกิจ เว็บไซต์บริษัท ร้านค้าออนไลน์ และ Landing Page พร้อมวางพื้นฐาน SEO และดูแลเว็บไซต์ให้พร้อมต่อยอด",
 };
 
 export default function RootLayout({ children }) {
