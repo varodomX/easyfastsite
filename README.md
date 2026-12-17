@@ -1,4 +1,4 @@
-# Varodom Portfolio
+# Easyfastsite Portfolio
 
 A Thai-language developer portfolio built with Next.js, React, and Tailwind CSS. The visual direction takes inspiration from https://bon8.co.th/: white backgrounds, navy typography, blue–violet–pink accents, and generous spacing.
 

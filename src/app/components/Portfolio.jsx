@@ -154,8 +154,8 @@ export default function Portfolio() {
       </a>
       <header className="site-header">
         <nav className="wrap nav" aria-label="เมนูหลัก">
-          <a href="#" className="wordmark" aria-label="Varodom หน้าแรก">
-            varodom<span className="logo-dot">.</span>
+          <a href="#" className="wordmark" aria-label="Easyfastsite หน้าแรก">
+            Easyfastsite<span className="logo-dot">.</span>
           </a>
           <div className={`nav-links ${menu ? "is-open" : ""}`}>
             {[
@@ -206,7 +206,7 @@ export default function Portfolio() {
               สู่<span className="gradient-text">ประสบการณ์ดิจิทัล</span>ที่ใช่
             </h1>
             <p className="hero-description">
-              สวัสดีครับ ผม Varodom — Developer & Digital Creator
+              สวัสดีครับ ผม Easyfastsite — Developer & Digital Creator
               <br className="desktop-break" /> ผสานการออกแบบและเทคโนโลยี
               เพื่อสร้างเว็บไซต์ที่สวย ใช้งานง่าย และตอบโจทย์จริง
             </p>
@@ -237,7 +237,7 @@ export default function Portfolio() {
                   <i />
                 </span>
                 <span className="browser-address">
-                  <span>⌘</span> varodom / workspace
+                  <span>⌘</span> Easyfastsite / workspace
                 </span>
                 <span className="preview-live">
                   <span className="status-dot" /> Always creating
@@ -246,7 +246,7 @@ export default function Portfolio() {
               <div className="workspace">
                 <aside className="workspace-sidebar">
                   <span className="workspace-logo">
-                    v<span>.</span>
+                    e<span>.</span>
                   </span>
                   <div className="workspace-nav active">
                     <Squares2X2Icon /> Overview
@@ -261,9 +261,9 @@ export default function Portfolio() {
                     <SparklesIcon /> Let’s connect
                   </a>
                   <div className="sidebar-bottom">
-                    <span className="small-avatar">V</span>
+                    <span className="small-avatar">E</span>
                     <div>
-                      Varodom<small>Developer & Creator</small>
+                      Easyfastsite<small>Developer & Creator</small>
                     </div>
                     <span className="status-dot" />
                   </div>
@@ -320,7 +320,7 @@ export default function Portfolio() {
                         {"{"}
                         {"\n"}
                         <span className="code-line">02</span> name:{" "}
-                        <span className="code-blue">'Varodom'</span>,{"\n"}
+                        <span className="code-blue">'Easyfastsite'</span>,{"\n"}
                         <span className="code-line">03</span> focus:{" "}
                         <span className="code-blue">
                           'Meaningful experiences'
@@ -442,7 +442,7 @@ export default function Portfolio() {
               <div className="art-grid" />
               <span className="art-label">THE PERSON BEHIND THE PIXELS</span>
               <div className="monogram">
-                v<span>.</span>
+                e<span>.</span>
               </div>
               <div className="floating-tag tag-design">
                 <CursorArrowRaysIcon /> Design with empathy
@@ -462,7 +462,7 @@ export default function Portfolio() {
                 และ<span className="gradient-text">ไม่หยุดเรียนรู้</span>
               </h2>
               <p>
-                ผม Varodom นักพัฒนาที่สนุกกับการเปลี่ยนโจทย์ให้เป็นประสบการณ์ดิจิทัลที่ใช้งานได้จริง
+                ผม Easyfastsite นักพัฒนาที่สนุกกับการเปลี่ยนโจทย์ให้เป็นประสบการณ์ดิจิทัลที่ใช้งานได้จริง
                 สนใจทั้งสิ่งที่ผู้ใช้มองเห็น และระบบที่ทำงานอยู่เบื้องหลัง
               </p>
               <p>
@@ -612,11 +612,11 @@ export default function Portfolio() {
       <footer className="wrap footer">
         <div>
           <a className="wordmark" href="#">
-            varodom<span className="logo-dot">.</span>
+            Easyfastsite<span className="logo-dot">.</span>
           </a>
           <p>Thoughtfully designed. Purposefully built.</p>
         </div>
-        <span>© {new Date().getFullYear()} Varodom</span>
+        <span>© {new Date().getFullYear()} Easyfastsite</span>
         <a href="#" className="back-top">
           กลับด้านบน <ArrowUpRightIcon />
         </a>
