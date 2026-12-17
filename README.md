@@ -1,30 +1,39 @@
-# Portfolio Website
+# Varodom Portfolio
 
-This is a portfolio website built with Next.js and Tailwind CSS. It showcases your skills, projects, and achievements in an elegant and responsive design.
+A Thai-language developer portfolio built with Next.js, React, and Tailwind CSS. The visual direction takes inspiration from https://bon8.co.th/: white backgrounds, navy typography, blue–violet–pink accents, and generous spacing.
 
-## Installation
+## Run locally
 
-1. Clone the repository: `git clone https://github.com/judygab/nextjs-portfolio.git`
-2. Navigate to the project directory: `cd portfolio-website`
-3. Install the dependencies: `npm install`
+```sh
+npm ci
+npm run dev
+```
 
-## Usage
+Open http://localhost:3000. For production, run `npm run build` followed by `npm start`.
 
-1. Start the development server: `npm run dev`
-2. Open your browser and visit `http://localhost:3000` to view the website.
+## Customize
 
-## Dependencies
+- `src/app/components/Portfolio.jsx`: profile copy, project data, skills, navigation, and contact form.
+- `src/app/globals.css`: responsive layout, typography, colors, and component styles.
+- `src/app/layout.js`: page title, description, and language.
+- `public/images/projects/`: existing project preview images. Replace the starter projects and descriptions with your own verified work before publishing.
 
-The following dependencies are required for this project:
+The project cards open a detail dialog. Categories filter the collection, and skill buttons switch the displayed toolkit. The mobile menu closes after navigation. Typography is self-hosted; Noto Sans Thai is distributed under the included `public/fonts/OFL.txt` license.
 
-- Next.js: A React framework for server-side rendering and static site generation.
-- Tailwind CSS: A highly customizable CSS framework.
-- React: A JavaScript library for building user interfaces.
-- React Icons: A collection of popular icons for React projects.
-- TypeScript: A typed superset of JavaScript that compiles to plain JavaScript.
-- Resend: Resend is the email API for developers.
+## Contact form
 
-## License
+Copy `.env.example` to `.env.local` and configure:
 
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT). Feel free to use, modify, and distribute the code as per the terms of the license.
+- `RESEND_API_KEY`: your Resend API key.
+- `FROM_EMAIL`: a sending address on a domain verified with Resend; contact messages are delivered to this address.
 
+The sender's email is set as Reply-To. The server validates input and reports delivery or configuration errors to the form. No email is sent while these variables are missing.
+
+## Validation
+
+```sh
+npm run lint
+npm run build
+```
+
+MIT licensed. See `LICENSE`.
